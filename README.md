@@ -1,4 +1,4 @@
-# Proyecto Final UTN — Predicción de Churn en Telecomunicaciones (Grupo H)
+# Proyecto Final UTN — Predicción de Churn en Telecomunicaciones 
 
 Este proyecto corresponde al **Trabajo Final de la Diplomatura en Ciencia de Datos (UTN)**.  
 El objetivo es **predecir la baja de clientes (churn)** en una empresa de telecomunicaciones mediante **modelos de machine learning** y evaluar la solución tanto desde el punto de vista **técnico** como de **negocio**.
